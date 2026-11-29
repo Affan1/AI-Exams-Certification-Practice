@@ -1,5 +1,7 @@
 # Week 1: Foundry setup + keyless model calls (30 Nov - 6 Dec 2026, ~8 h)
 
+> **Start here: [LAB1-STEPS.md](LAB1-STEPS.md)** has every click and command for Days 1-3.
+
 Exam areas: *Plan and manage* (choose models, deployment options, quotas, keyless credentials,
 role policies) and *GenAI* ("Configure an application to connect to a Foundry project").
 
@@ -26,7 +28,7 @@ role policies) and *GenAI* ("Configure an application to connect to a Foundry pr
 3. Open Management → Quota. Find where the subscription's TPM quota for that model + region is shown.
 
 **Day 3 (2 h) Keyless call (`lab1_chat.py`)**
-1. Assign yourself **Azure AI User** on the Foundry resource (IAM → Add role assignment).
+1. Check you have **Foundry User** (renamed from *Azure AI User*) on the Foundry resource. It's auto-assigned if you own the subscription.
 2. Set up the Python env (see `../README.md`), fill `.env`, `az login`.
 3. `python week1/lab1_chat.py "What is a deployment in Foundry?"`
 4. Break it on purpose, one thing at a time, and note the error:

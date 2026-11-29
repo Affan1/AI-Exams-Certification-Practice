@@ -6,7 +6,7 @@ Answer without notes. Write your answers at the bottom, then open the key.
    A. API key in Key Vault  B. System-assigned managed identity  C. Service principal with a client secret  D. User-assigned managed identity shared by all apps
 
 2. Locally, `lab1_chat.py` fails with HTTP 403. `az account show` works. Most likely cause?
-   A. Wrong endpoint  B. Missing data-plane role (e.g. Azure AI User) on the Foundry resource  C. Expired API key  D. Deployment is out of quota
+   A. Wrong endpoint  B. Missing data-plane role (e.g. Foundry User) on the Foundry resource  C. Expired API key  D. Deployment is out of quota
 
 3. A German bank needs prompts and completions processed only inside the EU, but wants more capacity than a single region gives. Which deployment type?
    A. Global Standard  B. Data Zone Standard  C. Global Batch  D. Standard in West US

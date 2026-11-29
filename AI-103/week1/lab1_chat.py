@@ -1,7 +1,7 @@
 """Week 1 / Lab 1: keyless call to a Foundry model with the Responses API.
 
 Run:  python week1/lab1_chat.py "Explain TPM quota in one sentence"
-Needs: az login, the 'Azure AI User' role on the Foundry project, and a .env file (see .env.example).
+Needs: az login, the 'Foundry User' role (formerly 'Azure AI User') on the Foundry project, and a .env file (see .env.example).
 """
 
 import os
